@@ -1,17 +1,18 @@
 # CPU and Disk Scheduling Simulator
 
-A standalone Java Swing desktop application built for **ICS26012 – Operating Systems** that simulates two CPU scheduling algorithms and two disk scheduling algorithms.
+A standalone Java Swing desktop application built for **ICS26012 – Operating Systems** (1st Semester, AY 2026–2027) that simulates two CPU scheduling algorithms and two disk scheduling algorithms.
 
-* **Group:** Group 4 – Ulysses 
+* **Group:** Group 4 – Ulysses (Section 3ITB)
+* **Repository:** https://github.com/airuz4/Ulysses-Finals-Algo
 
 ## Group Members & Assigned Algorithms
 
 | Member | Algorithm | Coordination Role |
 | :--- | :--- | :--- |
-| justin-aviles | C-LOOK | Documentation Lead |
-| airuz4 | C-SCAN | Leader |
-| tent-spritemismo | First-Come First-Served (FCFS) | Video Lead |
-| JoHenreich | Priority (Preemptive) | Testing Lead |
+| Justin Rei M. Aviles | C-LOOK | Documentation Lead |
+| Airuz Arnold D. Balungay | C-SCAN | Leader |
+| Carlo Magnus I. Cuison | First-Come First-Served (FCFS) | Video Lead |
+| Johann Henreich R. Gomez | Priority (Preemptive) | Testing Lead |
 
 ---
 
@@ -54,7 +55,7 @@ java -cp out Main
 ### Building the Executable JAR
 After compiling into `out/`:
 ```bash
-jar cfe uly.jar Main -C out .
+jar cfe Uly.jar Main -C out .
 ```
 
 ---
